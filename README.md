@@ -48,8 +48,10 @@ en el servidor 178.128.14.98.
 | Semgrep | reportes/semgrep.json | 0 hallazgos en app.py y requirements.txt |
 | Syft | reportes/sbom.json | SBOM SPDX de la imagen |
 | Trivy | reportes/trivy.txt | 54 HIGH/CRITICAL en la base Debian; 0 en paquetes Python |
-| Hadolint | reportes/hadolint.txt | DL3066 (USER no numérico), DL3025 (CMD sin formato JSON) |
+| Hadolint | reportes/hadolint.txt | DL3066 (info, USER no numerico). DL3025 corregido: HEALTHCHECK en formato JSON |
 
 ## Monitoreo (`./seguridad.sh monitorear`)
 Verifica `/health`, muestra el estado de los contenedores `est26_*` y los últimos 15 logs,
 y lo registra con fecha en `monitoreo.log`.
+
+**Hallazgo:** se registro un WORKER TIMEOUT de Gunicorn (no URI read) causado por una conexion anticipada del navegador. Gunicorn reemplazo el worker automaticamente y la API siguio respondiendo 200.
