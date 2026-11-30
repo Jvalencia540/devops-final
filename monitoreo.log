@@ -1,0 +1,25 @@
+===== 2026-11-30 17:31:45 =====
+{"base_de_datos":"conectada","estado":"ok"}
+
+ESTADO API: OK
+--- Contenedores ---
+NAMES       STATUS                    PORTS
+est26_api   Up 25 minutes (healthy)   0.0.0.0:8026->5000/tcp, [::]:8026->5000/tcp
+est26_db    Up 25 minutes (healthy)   5432/tcp
+--- Ultimos logs API ---
+{"fecha": "2026-11-30T17:25:29+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 12.28, "ip": "38.51.247.96"}
+{"fecha": "2026-11-30T17:25:30+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/favicon.ico", "estado": 404, "duracion_ms": 1.01, "ip": "38.51.247.96"}
+{"fecha": "2026-11-30T17:25:53+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 44.21, "ip": "127.0.0.1"}
+{"fecha": "2026-11-30T17:26:24+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 31.5, "ip": "127.0.0.1"}
+{"fecha": "2026-11-30T17:26:55+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 33.04, "ip": "127.0.0.1"}
+{"fecha": "2026-11-30T17:27:26+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 23.2, "ip": "127.0.0.1"}
+{"fecha": "2026-11-30T17:27:57+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 19.62, "ip": "127.0.0.1"}
+{"fecha": "2026-11-30T17:28:28+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 23.47, "ip": "127.0.0.1"}
+{"fecha": "2026-11-30T17:28:58+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 10.82, "ip": "127.0.0.1"}
+{"fecha": "2026-11-30T17:29:31+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 45.7, "ip": "127.0.0.1"}
+{"fecha": "2026-11-30T17:30:04+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 56.19, "ip": "127.0.0.1"}
+{"fecha": "2026-11-30T17:30:36+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 55.09, "ip": "127.0.0.1"}
+{"fecha": "2026-11-30T17:31:08+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 71.51, "ip": "127.0.0.1"}
+{"fecha": "2026-11-30T17:31:40+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 39.6, "ip": "127.0.0.1"}
+{"fecha": "2026-11-30T17:31:45+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 30.19, "ip": "172.27.0.1"}
+
